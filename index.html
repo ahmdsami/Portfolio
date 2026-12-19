@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Ahmed Samy Shebl, Frontend Developer (React, TypeScript)">
+<title>Ahmed Samy portfolio</title>
+<meta name="claude:search" content="Personal portfolio of Ahmed Samy Shebl, a frontend developer working with React and TypeScript. One page with projects and live demos, skills, education and contact links. Clean layout with a signal-wave motif from his communications engineering background.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400&display=swap">
+<style>
+/* layout: single column; hero over a signal trace, projects as stacked rows */
+:root{--bg:#f5f8fa;--fg:#0d2230;--muted:#526975;--line:#d8e3e9;--accent:#006d77;--on:#ffffff;
+--d:'Space Grotesk',system-ui,sans-serif;--b:'Inter',system-ui,sans-serif;--m:'JetBrains Mono',ui-monospace,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#081219;--fg:#e4eff3;--muted:#91a9b4;--line:#1e343f;--accent:#4fd1c5;--on:#06201f;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#081219;--fg:#e4eff3;--muted:#91a9b4;--line:#1e343f;--accent:#4fd1c5;--on:#06201f;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--bg);color:var(--fg);font:16px/1.65 var(--b);margin:0;padding-block:20px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:860px;margin:auto}
+a{color:var(--accent)} a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;font-size:14px}
+nav b{font-family:var(--d);margin-right:auto} nav a{color:var(--muted);text-decoration:none}
+header{padding:64px 0 24px}
+.k{font:13px var(--m);color:var(--accent);margin:0 0 10px}
+h1{font:700 clamp(40px,8vw,72px)/1.04 var(--d);letter-spacing:-.02em;margin:0 0 20px;text-wrap:balance}
+header p.lead{font-size:19px;max-width:58ch;color:var(--muted);margin:0 0 28px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{padding:10px 18px;border:1px solid var(--accent);border-radius:999px;text-decoration:none;font-weight:600;font-size:15px}
+.btn.f{background:var(--accent);color:var(--on)}
+svg.wave{display:block;width:100%;height:64px;margin-top:40px}
+section{border-top:1px solid var(--line);padding:40px 0;display:grid;gap:22px}
+h2{font:500 26px/1.2 var(--d);margin:0} h3{font:500 21px/1.3 var(--d);margin:0 0 6px}
+p{margin:0}
+.proj{display:grid;gap:8px;padding:20px 0;border-bottom:1px solid var(--line)} .proj:last-child{border:0;padding-bottom:0}
+.proj p{max-width:65ch;color:var(--muted)}
+.stack{font:12.5px var(--m);color:var(--fg)}
+.links{display:flex;gap:20px;font-weight:600;font-size:15px}
+dl{display:grid;grid-template-columns:130px 1fr;gap:12px 16px;margin:0} dt{color:var(--muted);font-size:14px} dd{margin:0;min-width:0}
+.mail{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.mail code{font:16px var(--m);user-select:all;overflow-wrap:anywhere}
+button{font:600 14px var(--b);background:none;color:var(--accent);border:1px solid var(--line);border-radius:999px;padding:7px 14px;cursor:pointer}
+footer{font-size:13px;color:var(--muted);padding-top:24px;border-top:1px solid var(--line)}
+@media (max-width:520px){dl{grid-template-columns:1fr;gap:2px} dd{margin-bottom:12px} header{padding-top:44px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><b>Ahmed Samy</b><a href="#projects">Projects</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<header>
+<p class="k">Frontend Developer · Cairo, Egypt</p>
+<h1>I build responsive web apps with React and TypeScript.</h1>
+<p class="lead">Hi, I'm Ahmed Samy Shebl, a communications and electronics engineer turned frontend developer. I'm looking for a Frontend Developer or Junior Software Engineer role.</p>
+<div class="btns"><a class="btn f" href="#projects">See my projects</a><a class="btn" href="https://www.linkedin.com/in/ahmed-sami-92a193312/" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="https://github.com/ahmdsami" target="_blank" rel="noopener">GitHub</a></div>
+<svg class="wave" viewBox="0 0 860 64" preserveAspectRatio="none" aria-hidden="true"><path id="w" fill="none" style="stroke:var(--accent)" stroke-width="1.5" vector-effect="non-scaling-stroke"/></svg>
+</header>
+<section id="projects"><h2>Projects</h2><div>
+<article class="proj"><h3>Weather Dashboard</h3><p>Current conditions, multi-day forecasts and air quality, with city search, location detection and °C/°F switching. I refactored it into reusable components and custom hooks, and added caching for weather and geocoding data.</p><span class="stack">React · TypeScript · Vite · Tailwind CSS v4 · Open-Meteo</span><div class="links"><a href="https://ahmdsami.github.io/Dynamic_Weather_Dashboard/" target="_blank" rel="noopener">Live demo</a><a href="https://github.com/ahmdsami/Dynamic_Weather_Dashboard" target="_blank" rel="noopener">Code</a></div></article>
+<article class="proj"><h3>Interactive Chess Explorer &amp; PGN Replayer</h3><p>Explore 10 popular openings and replay PGN games move by move. chess.js enforces legal moves, while React keeps the board, move history and navigation in sync.</p><span class="stack">React · JavaScript · Vite · React Router · CSS Modules · chess.js</span><div class="links"><a href="https://ahmdsami.github.io/Interactive-Chess-Opening/" target="_blank" rel="noopener">Live demo</a><a href="https://github.com/ahmdsami/Interactive-Chess-Opening" target="_blank" rel="noopener">Code</a></div></article>
+<article class="proj"><h3>Capital Shop</h3><p>A responsive fashion e-commerce landing page, built from a Colorlib design with semantic HTML, Flexbox and CSS Grid.</p><span class="stack">HTML5 · CSS3 · Flexbox · CSS Grid</span><div class="links"><a href="https://ahmdsami.github.io/Capital-Shop-E-Commerce-Frontend-Template./" target="_blank" rel="noopener">Live demo</a><a href="https://github.com/ahmdsami/Capital-Shop-E-Commerce-Frontend-Template." target="_blank" rel="noopener">Code</a></div></article>
+</div></section>
+<section id="about"><h2>About</h2>
+<p>My engineering degree taught me to take a complex system apart and reason about how its pieces talk to each other. I now apply that to interfaces: clear components, predictable state and clean API integration.</p>
+<dl><dt>Education</dt><dd>B.E. Electrical Engineering (Communications &amp; Electronics), Higher Technological Institute, 2018–2024</dd>
+<dt>Graduation project</dt><dd>MATLAB simulation comparing O-OFDM techniques for underwater visible light communication. Grade: A+</dd>
+<dt>Courses</dt><dd>Developing Front-End Apps with React, Coursera (2026)<br>Frontend Web Development Track, JS &amp; TS (2023)<br>Python for Everybody Specialization, Coursera (2022)</dd>
+<dt>Languages</dt><dd>Arabic (native), English (B2)</dd></dl></section>
+<section id="skills"><h2>Skills</h2>
+<dl><dt>Frontend</dt><dd>React, TypeScript, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS, CSS Modules, Bootstrap 5, React Router</dd>
+<dt>Tools</dt><dd>Vite, Git, GitHub, chess.js</dd>
+<dt>Also</dt><dd>Python, C, C++, MATLAB, SQL (basic), PHP (basic)</dd>
+<dt>Concepts</dt><dd>Data structures &amp; algorithms, responsive design, REST API integration</dd></dl></section>
+<section id="contact"><h2>Let's talk</h2>
+<div class="mail"><code id="em">asamy20238@gmail.com</code><button id="cp" type="button">Copy email</button></div></section>
+<footer>© 2026 Ahmed Samy Shebl</footer>
+</div>
+<script>
+let d='';for(let x=0;x<=860;x+=2){let e=Math.sin(Math.PI*x/860);d+=(x?'L':'M')+x+' '+(32+e*(18*Math.sin(x/19)+9*Math.sin(x/7.3))).toFixed(1)}
+document.getElementById('w').setAttribute('d',d);
+const b=document.getElementById('cp'),m=document.getElementById('em');
+b.onclick=()=>{const f=()=>{getSelection().selectAllChildren(m);b.textContent='Selected, copy it'};
+try{navigator.clipboard.writeText(m.textContent).then(()=>b.textContent='Copied',f)}catch(e){f()}};
+</script>
+</body>
+</html>
