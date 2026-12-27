@@ -6,7 +6,7 @@ export default function Home() {
       <section className="flex flex-col text-center">
 
         {/* Location */}
-        <div className="mb-8 flex justify-center items-center gap-1 text-neutral-500
+        <div className="mt-20 mb-6 flex justify-center items-center gap-1 text-neutral-500
           text-sm
           sm:text-base
           md:text-lg
@@ -73,7 +73,7 @@ export default function Home() {
         {/* Social Links */}
         <div className="mt-8 flex items-center gap-3 justify-center">
           <a
-            href="#"
+            href="https://www.linkedin.com/in/ahmed-sami-92a193312/"
             className="
             rounded-md 
             bg-white 
@@ -88,7 +88,7 @@ export default function Home() {
           </a>
 
           <a
-            href="#"
+            href="https://github.com/ahmdsami"
             className="
             rounded-md 
             bg-[#222222] 
