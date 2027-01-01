@@ -44,7 +44,7 @@ export default function Contact() {
     }
 
     return (
-        <section id="contact" className="mx-auto w-full max-w-6xl px-4 py-20">
+        <section id="contact" className="mx-auto w-full max-w-7xl px-4 py-20">
             <div className="relative overflow-hidden rounded-3xl border border-white/10 bg-neutral-950 px-5 py-14 sm:px-10">
                 {/* soft background glows */}
                 <div className="pointer-events-none absolute -top-32 left-1/4 h-72 w-72 rounded-full bg-violet-600/25 blur-3xl" />
