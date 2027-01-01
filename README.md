@@ -32,17 +32,32 @@ Built with React and TypeScript, it focuses on a clean interface, responsive lay
 | Tailwind CSS | Styling and responsive layouts |
 | Vite | Development and build tooling |
 | React Icons | Interface icons |
+
 ## Screenshots
 
-Take a look at the portfolio across its main sections.
+<p align="center">
+  <img src="Shots/shot1.png" width="85%" alt="Portfolio screenshot 1" />
+</p>
 
-| Home | About |
-|:---:|:---:|
-| ![Home](Shots/shot1.png) | ![About](Shots/shot2.png) |
-| Projects | Contact |
-| ![Projects](Shots/shot3.png) | ![Contact](Shots/shot4.png) |
-| Additional View 1 | Additional View 2 |
-| ![Additional View 1](Shots/shot5.png) | ![Additional View 2](Shots/shot6.png) |
+<p align="center">
+  <img src="Shots/shot2.png" width="85%" alt="Portfolio screenshot 2" />
+</p>
+
+<p align="center">
+  <img src="Shots/shot3.png" width="85%" alt="Portfolio screenshot 3" />
+</p>
+
+<p align="center">
+  <img src="Shots/shot4.png" width="85%" alt="Portfolio screenshot 4" />
+</p>
+
+<p align="center">
+  <img src="Shots/shot5.png" width="85%" alt="Portfolio screenshot 5" />
+</p>
+
+<p align="center">
+  <img src="Shots/shot6.png" width="85%" alt="Portfolio screenshot 6" />
+</p>
 
 ## Getting Started
 
