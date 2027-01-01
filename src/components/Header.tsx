@@ -15,8 +15,8 @@ export default function Header() {
     const [open, setOpen] = useState(false)
 
     return (
-        <header className="relative w-full border-b border-[#303030] text-white">
-            <div className="mx-auto flex h-15 max-w-6xl items-center justify-between px-4 sm:px-6">
+        <header className="relative w-full text-white">
+            <div className="mx-auto flex h-15 max-w-6xl items-center justify-between px-4 sm:px-6 border-b border-[#303030]">
                 <a href="#home" className="font-bold">AHMED</a>
 
                 <nav className="hidden gap-8 md:flex">
