@@ -35,20 +35,28 @@ Built with React and TypeScript, it focuses on a clean interface, responsive lay
 
 ## Screenshots
 
-| Hero & Introduction | About & Journey |
-| :---: | :---: |
-| ![Hero Section](./Shots/shot1.png) | ![About Section](./Shots/shot2.png) |
-| *Personal introduction and call-to-action* | *Background, engineering degree, and skills* |
+### Desktop Preview
+![Portfolio Hero & Overview](./Shots/hero.png)
 
-| Featured Projects | Contact Section |
-| :---: | :---: |
-| ![Projects Showcase](./Shots/shot3.png) | ![Contact Section](./Shots/shot4.png) |
-| *Weather Dashboard, Chess Explorer & Capital Shop* | *Email, CV download, LinkedIn & GitHub links* |
+<details>
+  <summary><strong>View more screenshots (Projects, Contact & Mobile)</strong></summary>
+  <br>
 
-| Mobile Navigation | Mobile Layout |
-| :---: | :---: |
-| ![Mobile Menu](./Shots/shot5.png) | ![Mobile View](./Shots/shot6.png) |
-| *Responsive header with resume button* | *Optimized layout for smaller screens* |
+  **Featured Projects**
+  ![Featured Projects](./Shots/shot1.png)
+
+  **About & Journey**
+  ![About Section](./Shots/shot2.png)
+
+  **Contact Section**
+  ![Contact Section](./Shots/shot3.png)
+
+  **Mobile Responsive View**
+  <p align="left">
+    <img src="./Shots/shot5.png" width="45%" alt="Mobile Navigation" />
+    <img src="./Shots/shot6.png" width="45%" alt="Mobile Layout" />
+  </p>
+</details>
 ## Getting Started
 
 To run the project locally:
