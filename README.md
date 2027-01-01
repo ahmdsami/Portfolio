@@ -36,20 +36,20 @@ Built with React and TypeScript, it focuses on a clean interface, responsive lay
 ## Screenshots
 
 ### Desktop Preview
-![Portfolio Hero & Overview](./Shots/hero.png)
+![Portfolio Hero & Overview](./Shots/shot1.png)
 
 <details>
   <summary><strong>View more screenshots (Projects, Contact & Mobile)</strong></summary>
   <br>
 
   **Featured Projects**
-  ![Featured Projects](./Shots/shot1.png)
+  ![Featured Projects](./Shots/shot21.png)
 
   **About & Journey**
-  ![About Section](./Shots/shot2.png)
+  ![About Section](./Shots/shot3.png)
 
   **Contact Section**
-  ![Contact Section](./Shots/shot3.png)
+  ![Contact Section](./Shots/shot4.png)
 
   **Mobile Responsive View**
   <p align="left">
