@@ -3,12 +3,3 @@
     padding: 80px 0;
     margin: 50px 0 ;
 }
-/* Marquee Element Animation */
-@keyframes marquee {
-  from { transform: translate3d(0, 0, 0); }
-  to   { transform: translate3d(-50%, 0, 0); }
-}
-
-:global(.animate-marquee) {
-  animation: marquee 40s linear infinite;
-}
