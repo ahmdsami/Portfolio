@@ -32,7 +32,17 @@ Built with React and TypeScript, it focuses on a clean interface, responsive lay
 | Tailwind CSS | Styling and responsive layouts |
 | Vite | Development and build tooling |
 | React Icons | Interface icons |
+## Screenshots
 
+Take a look at the portfolio across its main sections.
+
+| Home | About |
+|:---:|:---:|
+| ![Home](Shots/shot1.png) | ![About](Shots/shot2.png) |
+| Projects | Contact |
+| ![Projects](Shots/shot3.png) | ![Contact](Shots/shot4.png) |
+| Additional View 1 | Additional View 2 |
+| ![Additional View 1](Shots/shot5.png) | ![Additional View 2](Shots/shot6.png) |
 ## Getting Started
 
 To run the project locally:
