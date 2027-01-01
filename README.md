@@ -35,30 +35,20 @@ Built with React and TypeScript, it focuses on a clean interface, responsive lay
 
 ## Screenshots
 
-<p align="center">
-  <img src="Shots/shot1.png" width="85%" alt="Portfolio screenshot 1" />
-</p>
+| Hero & Introduction | About & Journey |
+| :---: | :---: |
+| ![Hero Section](./Shots/hero.png) | ![About Section](./Shots/about.png) |
+| *Personal introduction and call-to-action* | *Background, engineering degree, and skills* |
 
-<p align="center">
-  <img src="Shots/shot2.png" width="85%" alt="Portfolio screenshot 2" />
-</p>
+| Featured Projects | Contact Section |
+| :---: | :---: |
+| ![Projects Showcase](./Shots/projects.png) | ![Contact Section](./Shots/contact.png) |
+| *Weather Dashboard, Chess Explorer & Capital Shop* | *Email, CV download, LinkedIn & GitHub links* |
 
-<p align="center">
-  <img src="Shots/shot3.png" width="85%" alt="Portfolio screenshot 3" />
-</p>
-
-<p align="center">
-  <img src="Shots/shot4.png" width="85%" alt="Portfolio screenshot 4" />
-</p>
-
-<p align="center">
-  <img src="Shots/shot5.png" width="85%" alt="Portfolio screenshot 5" />
-</p>
-
-<p align="center">
-  <img src="Shots/shot6.png" width="85%" alt="Portfolio screenshot 6" />
-</p>
-
+| Mobile Navigation | Mobile Layout |
+| :---: | :---: |
+| ![Mobile Menu](./Shots/mobile-menu.png) | ![Mobile View](./Shots/mobile-view.png) |
+| *Responsive header with resume button* | *Optimized layout for smaller screens* |
 ## Getting Started
 
 To run the project locally:
