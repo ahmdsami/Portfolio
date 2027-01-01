@@ -48,9 +48,6 @@ Built with React and TypeScript, it focuses on a clean interface, responsive lay
   **About & Journey**
   ![About Section](./Shots/shot3.png)
 
-  **Contact Section**
-  ![Contact Section](./Shots/shot4.png)
-
   **Mobile Responsive View**
   <p align="left">
     <img src="./Shots/shot5.png" width="45%" alt="Mobile Navigation" />
