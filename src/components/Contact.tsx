@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { FaGithub, FaLinkedinIn } from 'react-icons/fa6'
-import { FiArrowUpRight, FiCheck, FiCopy, FiDownload, FiMail, FiMapPin, FiPhone } from 'react-icons/fi'
+import { FiArrowUpRight, FiCheck, FiCopy, FiDownload, FiMail, FiPhone } from 'react-icons/fi'
 
 const EMAIL = 'asamy20238@gmail.com'
 // the PDF lives in the public/ folder
