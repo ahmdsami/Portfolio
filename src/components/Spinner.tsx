@@ -15,7 +15,7 @@ export default function Spinner() {
     const items = [...technologies, ...technologies];
 
     return (
-        <section className="group mt-40 mb-20 overflow-hidden rounded-xl bg-[#0A0A0A] shadow-[0px_2px_15px_#0F0F0F]">
+        <section className="group my-40 overflow-hidden rounded-xl bg-[#0A0A0A] shadow-[0px_2px_15px_#0F0F0F]">
             <div className="overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_20%,black_75%,transparent)]">
                 <div className="flex w-max animate-marquee will-change-transform group-hover:[animation-play-state:paused]">
                     {[0, 1].map((group) => (
