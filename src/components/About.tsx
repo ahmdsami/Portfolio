@@ -13,7 +13,7 @@ const timeline = [
 export default function About() {
     return (
         <section
-            id="About"
+            id="about"
             className="mx-auto w-full scroll-mt-20 rounded-xl border border-neutral-800 bg-[#060606] px-4 py-8 text-center sm:px-6 md:px-10 md:py-10"
         >
             <p className="text-neutral-600">About me</p>
