@@ -37,23 +37,6 @@ Built with React and TypeScript, it focuses on a clean interface, responsive lay
 
 ### Desktop Preview
 ![Portfolio Hero & Overview](./Shots/shot1.png)
-
-<details>
-  <summary><strong>View more screenshots (Projects, Contact & Mobile)</strong></summary>
-  <br>
-
-  **Featured Projects**
-  ![Featured Projects](./Shots/shot21.png)
-
-  **About & Journey**
-  ![About Section](./Shots/shot3.png)
-
-  **Mobile Responsive View**
-  <p align="left">
-    <img src="./Shots/shot5.png" width="45%" alt="Mobile Navigation" />
-    <img src="./Shots/shot6.png" width="45%" alt="Mobile Layout" />
-  </p>
-</details>
 ## Getting Started
 
 To run the project locally:
