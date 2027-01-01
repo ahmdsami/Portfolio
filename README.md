@@ -45,21 +45,6 @@ Developed with **React, TypeScript, and Tailwind CSS**, the portfolio focuses on
   <img src="./Shots/shot2.png" width="100%" alt="Portfolio preview — Screenshot 2" />
 
   <br /><br />
-
-  <img src="./Shots/shot3.png" width="100%" alt="Portfolio preview — Screenshot 3" />
-
-  <br /><br />
-
-  <img src="./Shots/shot4.png" width="100%" alt="Portfolio preview — Screenshot 4" />
-
-  <br /><br />
-
-  <img src="./Shots/shot5.png" width="100%" alt="Portfolio preview — Screenshot 5" />
-
-  <br /><br />
-
-  <img src="./Shots/shot6.png" width="100%" alt="Portfolio preview — Screenshot 6" />
-
 </div>
 
 ## Features
