@@ -37,17 +37,17 @@ Built with React and TypeScript, it focuses on a clean interface, responsive lay
 
 | Hero & Introduction | About & Journey |
 | :---: | :---: |
-| ![Hero Section](./Shots/hero.png) | ![About Section](./Shots/about.png) |
+| ![Hero Section](./Shots/shot1.png) | ![About Section](./Shots/shot2.png) |
 | *Personal introduction and call-to-action* | *Background, engineering degree, and skills* |
 
 | Featured Projects | Contact Section |
 | :---: | :---: |
-| ![Projects Showcase](./Shots/projects.png) | ![Contact Section](./Shots/contact.png) |
+| ![Projects Showcase](./Shots/shot3.png) | ![Contact Section](./Shots/shot4.png) |
 | *Weather Dashboard, Chess Explorer & Capital Shop* | *Email, CV download, LinkedIn & GitHub links* |
 
 | Mobile Navigation | Mobile Layout |
 | :---: | :---: |
-| ![Mobile Menu](./Shots/mobile-menu.png) | ![Mobile View](./Shots/mobile-view.png) |
+| ![Mobile Menu](./Shots/shot5.png) | ![Mobile View](./Shots/shot6.png) |
 | *Responsive header with resume button* | *Optimized layout for smaller screens* |
 ## Getting Started
 
